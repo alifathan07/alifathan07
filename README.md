@@ -5,50 +5,51 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=C2793E&center=true&vCenter=true&width=600&lines=I+build+software+for+real+businesses.;I+turn+messy+workflows+into+systems.;I+build.+Ship.+Improve." width="100%" />
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=C2793E&center=true&vCenter=true&width=600&lines=I+build+software+for+real+businesses.;I+design+systems+from+the+ground+up.;I+build.+Ship.+Improve." />
 
 <br><br>
 
 ### `ALI / FATHAN`
 
-**Full-Stack Developer · Backend-Focused Builder**
+**Full-Stack Developer · Backend-Focused Product Builder**
 
 I build software that solves real business problems.
 
 Not just demos. Not just tutorials.
 
-**Real requirements → real systems → real users.**
+**Real requirements → engineered systems → real products.**
 
 `⌖ Casablanca, Morocco`
 
 <br>
 
 ```text
-╭──────────────────────────────╮
-│  SYSTEM STATUS               │
-│                              │
-│  ● BUILDING                  │
-│                              │
-│  CONFONDA ERP      SHIPPED   │
-│  MOROCCAN PAYROLL  BUILDING  │
-│                              │
-│  MODE: PRODUCT BUILDER       │
-│  NEXT: PRODUCTIZATION        │
-╰──────────────────────────────╯
+╭────────────────────────────────╮
+│  SYSTEM STATUS                 │
+│                                │
+│  ● PRODUCT BUILDER             │
+│                                │
+│  CONFONDA ERP       SHIPPED    │
+│  ENMAE PAIE         DEVELOPED  │
+│  ENMAE LICENSING    DEVELOPED  │
+│                                │
+│  FOCUS: SOFTWARE PRODUCTS      │
+│  NEXT: PRODUCTIZATION          │
+╰────────────────────────────────╯
 ```
 
 <br>
 
 <a href="https://github.com/alifathan07">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-0B1017?style=for-the-badge&logo=github&logoColor=E8EDF2" alt="Explore my work" />
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-0B1017?style=for-the-badge&logo=github&logoColor=E8EDF2" alt="GitHub" />
 </a>
 <a href="mailto:alifathan0210@gmail.com">
-  <img src="https://img.shields.io/badge/GET_IN_TOUCH-C2793E?style=for-the-badge&logo=gmail&logoColor=0B1017" alt="Get in touch" />
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-C2793E?style=for-the-badge&logo=gmail&logoColor=0B1017" alt="Email" />
 </a>
 
 <br><br>
 
-`FULL-STACK` · `BACKEND` · `SYSTEMS` · `BUSINESS SOFTWARE` · `PRODUCTS`
+`FULL-STACK` · `BACKEND` · `SYSTEM DESIGN` · `BUSINESS SOFTWARE` · `PRODUCTS`
 
 </div>
 
@@ -64,19 +65,19 @@ Not just demos. Not just tutorials.
 
 </div>
 
-I built Confonda ERP to replace fragmented manual workflows with one connected system.
+I built Confonda ERP to replace fragmented manual workflows with one connected business management system.
 
 It is used for actual day-to-day operations. This wasn't built as a portfolio piece.
 
-**The system handles:**
+**Core modules:**
 
-- Purchasing & suppliers
+- Purchasing & supplier management
 - Treasury & payments
 - Sales & invoicing
-- Construction sites
+- Construction site management
 - Cash management
 - Users & permissions
-- Dashboards & reports
+- Dashboards & reporting
 - PDF & Excel generation
 - Email & WhatsApp notifications
 - Mobile / API integration
@@ -104,7 +105,7 @@ STATUS: IN USE
 
 **Technology:**
 
-`Node.js` `Express` `Prisma` `MySQL` `EJS`
+`Node.js` `Express 5` `Prisma` `MySQL` `MariaDB` `EJS`
 
 <div align="center">
 
@@ -116,48 +117,84 @@ STATUS: IN USE
 
 <div align="center">
 
-## `02 / CURRENT BUILD`
+## `02 / SOFTWARE PRODUCT`
 
-### MOROCCAN PAYROLL SYSTEM
+### ENMAE PAIE
 
-**Payroll software built around real Moroccan workflows.**
+**Moroccan Payroll Management System**
+
+<img width="100%" src="https://img.shields.io/badge/PRODUCT-MOROCCAN_PAYROLL-C2793E?style=for-the-badge" />
 
 </div>
 
+A payroll management system designed around real Moroccan accounting and payroll workflows.
+
+The goal is to turn complex payroll calculations and administrative processes into a reliable desktop application for Moroccan businesses and accounting professionals.
+
+### CORE FEATURES
+
+**01 / Employee Management**
+- Employee records and information
+- Contract and employment details
+- Salary configuration
+- Employee lifecycle management
+
+**02 / Payroll Engine**
+
+Built around Moroccan payroll rules and calculations:
+
+- CNSS contributions
+- AMO contributions
+- Professional expenses deductions
+- Seniority bonuses
+- Family allowances
+- Absences and bonuses
+- Income tax (IR)
+- Cumulative payroll calculations
+- Net salary calculation
+
+**03 / Payroll Documents & Reporting**
+
+- Automated payslip generation
+- Payroll statements
+- CNSS reporting
+- State 9421
+- DGI Simpl-IR EDI integration
+- PDF and Excel exports
+
+**04 / Desktop Architecture**
+
+A local-first desktop application designed to keep sensitive payroll information on the customer's machine.
+
 ```text
-COMPANY
-   │
-   ▼
-EMPLOYEES
-   │
-   ▼
-PAYROLL ENGINE
-   │
-   ├── CNSS
-   ├── AMO
-   ├── SENIORITY
-   ├── ABSENCES
-   ├── BONUSES
-   ├── CUMULATIVE IR
-   └── NET SALARY
-   │
-   ▼
-BULLETIN
+             ENMAE PAIE
+                  │
+                  ▼
+           ELECTRON DESKTOP
+                  │
+                  ▼
+            EXPRESS SERVER
+                  │
+          ┌───────┴────────┐
+          ▼                ▼
+      PAYROLL ENGINE    EJS UI
+          │
+          ▼
+       SQLITE DB
+          │
+          ▼
+   LOCAL PAYROLL DATA
 ```
 
-### CURRENT FOCUS
+**Technology:**
 
-- `01` Payroll calculations
-- `02` Database design
-- `03` Authentication
-- `04` Business rules
-- `05` Payslips
-
-**Built around actual Moroccan payroll rules, not generic demo calculations.**
+`Electron` `Node.js` `Express 5` `EJS` `Prisma` `SQLite` `JavaScript`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/STATUS-BUILDING-C2793E?style=for-the-badge" alt="Building" />
+**CORE DEVELOPMENT COMPLETED**
+
+`MOROCCAN PAYROLL` · `LOCAL-FIRST ARCHITECTURE` · `DESKTOP SOFTWARE`
 
 </div>
 
@@ -165,11 +202,141 @@ BULLETIN
 
 <div align="center">
 
-## `03 / THE STACK`
+## `03 / BACKEND INFRASTRUCTURE`
+
+### ENMAE LICENSING
+
+**Independent License Management & Device Authorization System**
+
+<img width="100%" src="https://img.shields.io/badge/PROJECT-LICENSING_INFRASTRUCTURE-C2793E?style=for-the-badge" />
+
+</div>
+
+Building a desktop product is not only about developing its features. It also requires infrastructure to manage customers, subscriptions, devices and access.
+
+Enmae Licensing is an independent backend service designed to manage and secure software licenses for Enmae desktop applications.
+
+### SYSTEM ARCHITECTURE
+
+```text
+             ENMAE PAIE
+            DESKTOP APP
+                 │
+                 ▼
+          DEVICE ACTIVATION
+                 │
+                 ▼
+          LICENSING API
+                 │
+                 ▼
+          LICENSE BACKEND
+                 │
+        ┌────────┼────────┐
+        ▼        ▼        ▼
+     LICENSE   DEVICE   CUSTOMER
+     CONTROL   CONTROL  MANAGEMENT
+        │        │        │
+        └────────┼────────┘
+                 │
+                 ▼
+          SIGNED RESPONSES
+                 │
+                 ▼
+          DESKTOP VALIDATION
+```
+
+### IMPLEMENTED CAPABILITIES
+
+**01 / License Management**
+
+- Customer management
+- License creation and assignment
+- License expiration
+- Suspend and revoke licenses
+- Reactivate licenses
+- License event tracking
+
+**02 / Device Management**
+
+- Device activation
+- Device identification
+- Device limits
+- Device replacement and deactivation
+- Device activity tracking
+- License-to-device association
+
+**03 / Cryptographic Security**
+
+- Ed25519 digital signatures
+- Signed device certificates
+- Server-signed synchronization responses
+- Device-specific authorization
+- Certificate-based offline verification
+
+**04 / Offline Licensing**
+
+- Local license verification
+- Synchronization and grace periods
+- Per-device synchronization sequence
+- Offline access checks
+- Anti-rollback synchronization anchor
+
+**05 / Desktop Integration**
+
+- Automatic desktop activation
+- Backend license verification
+- Subscription enforcement
+- Remote license status synchronization
+- Licensing checks integrated into protected application routes
+
+**06 / Administration**
+
+- Customer management
+- License management
+- Device management
+- Payment records
+- License events and activity tracking
+
+### ARCHITECTURE & TECHNOLOGY
+
+```text
+DESKTOP APPLICATION
+Electron + Express + SQLite
+          │
+          │ HTTPS API
+          ▼
+LICENSING BACKEND
+Express 5 + Prisma
+          │
+          ▼
+     MYSQL / MARIADB
+          │
+          ▼
+ADMIN DASHBOARD
+EJS + Clerk Authentication
+```
+
+**Technology:**
+
+`Node.js` `Express 5` `Prisma` `MySQL` `Electron` `SQLite` `Ed25519` `Clerk`
+
+The desktop application keeps payroll data locally, while the independent licensing backend handles authorization and license management.
+
+<div align="center">
+
+**A SEPARATE LICENSING SERVICE. NOT JUST A LICENSE KEY CHECK.**
+
+</div>
+
+---
+
+<div align="center">
+
+## `04 / THE STACK`
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,js,mysql,prisma,html,css,jquery,git,github,vscode,postman&perline=4" width="100%" alt="Technology stack" />
+<img width="100%" src="https://skillicons.dev/icons?i=nodejs,express,js,mysql,sqlite,prisma,electron,html,css,jquery,git,github,vscode,postman&perline=4" alt="Technology stack" />
 
 </div>
 
@@ -177,45 +344,53 @@ BULLETIN
 
 <div align="center">
 
-## `04 / HOW I BUILD`
+## `05 / HOW I BUILD`
+
+<br>
 
 </div>
 
 ```text
-       PROBLEM
-          │
-          ▼
-   REQUIREMENTS
-          │
-          ▼
-      DATA MODEL
-          │
-          ▼
-   BUSINESS LOGIC
-          │
-          ▼
-         API
-          │
-          ▼
-          UI
-          │
-          ▼
-     REAL USERS
-          │
-          ▼
-       FEEDBACK
-          │
-          ▼
-       IMPROVE
-          │
-          └───────────────↻
+       REAL PROBLEM
+            │
+            ▼
+       REQUIREMENTS
+            │
+            ▼
+        DATA MODEL
+            │
+            ▼
+      ARCHITECTURE
+            │
+            ▼
+      BUSINESS LOGIC
+            │
+            ▼
+           API
+            │
+            ▼
+            UI
+            │
+            ▼
+       INTEGRATION
+            │
+            ▼
+        REAL USERS
+            │
+            ▼
+         FEEDBACK
+            │
+            ▼
+         IMPROVE
+            │
+            └──────────────↻
 ```
 
 <div align="center">
 
 I care less about collecting technologies and more about understanding the path from
 
-**problem → product.**
+**problem → architecture → product.**
 
 </div>
 
@@ -223,7 +398,7 @@ I care less about collecting technologies and more about understanding the path 
 
 <div align="center">
 
-## `05 / PHILOSOPHY`
+## `06 / PHILOSOPHY`
 
 <br>
 
@@ -243,8 +418,6 @@ Put it in production.
 
 Listen. Iterate. Repeat.
 
-<br>
-
 </div>
 
 ```js
@@ -261,33 +434,35 @@ const philosophy = {
 
 <div align="center">
 
-## `06 / DIRECTION`
+## `07 / DIRECTION`
 
 <br>
 
 ```text
-FREELANCE
-    ↓
-REAL SOFTWARE
-    ↓
-BUSINESS SYSTEMS
-    ↓
-PRODUCTS
-    ↓
-SAAS
+SOFTWARE DEVELOPMENT
+          ↓
+   BUSINESS SYSTEMS
+          ↓
+    REAL PRODUCTS
+          ↓
+  PRODUCT OWNERSHIP
+          ↓
+   SUSTAINABLE BUSINESS
 ```
 
 <br>
 
 ### The goal isn't to know thirty frameworks.
 
-### The goal is to take a real problem,
+### The goal is to understand a real problem,
 
-### build the system,
+### engineer the solution,
+
+### build the product,
 
 ### ship it,
 
-### and get paid for it.
+### and create something people pay for.
 
 </div>
 
@@ -295,13 +470,13 @@ SAAS
 
 <div align="center">
 
-## `07 / NOW`
+## `08 / CURRENT FOCUS`
 
 <br>
 
-**BUILDING**
+**PRODUCT DEVELOPMENT**
 
-Moroccan Payroll
+Enmae Paie & Licensing
 
 <br>
 
@@ -311,21 +486,21 @@ Confonda ERP
 
 <br>
 
-**LEARNING**
+**ENGINEERING**
 
-Architecture & systems design
+Backend architecture & system design
 
 <br>
 
-**IMPROVING**
+**LEARNING**
 
-Engineering fundamentals
+Data structures & engineering fundamentals
 
 <br>
 
 **NEXT**
 
-Productization
+Productization & growth
 
 <br><br>
 
