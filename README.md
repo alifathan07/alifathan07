@@ -1,40 +1,26 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<br>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=ALI%20FATHAN&fontSize=48&fontColor=E8EDF2&animation=fadeIn&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%2F%2F%20BUILDER%20%2F%2F%20SHIPPER&descSize=12&descColor=C2793E&descAlignY=64&color=0:080C12,50:101722,100:1B2735](https://capsule-render.vercel.app/api?type=waving\&height=180\&section=header\&text=ALI%20FATHAN\&fontSize=48\&fontColor=E8EDF2\&animation=fadeIn\&fontAlignY=42\&desc=SOFTWARE%20ENGINEER%20%2F%2F%20BUILDER%20%2F%2F%20SHIPPER\&descSize=12\&descColor=C2793E\&descAlignY=64\&color=0:080C12,50:101722,100:1B2735)" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=ALI%20FATHAN&fontSize=64&fontColor=E8EDF2&animation=fadeIn&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%2F%2F%20BUILDER%20%2F%2F%20SHIPPER&descSize=15&descColor=C2793E&descAlignY=62&color=0:080C12,50:101722,100:1B2735" />
+\<br>
 
-<br>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=C2793E&center=true&vCenter=true&width=600&lines=I+build+software+for+real+businesses.;I+turn+messy+workflows+into+systems.;I+build.+Ship.+Improve](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=900\&color=C2793E\&center=true\&vCenter=true\&width=600\&lines=I+build+software+for+real+businesses.;I+turn+messy+workflows+into+systems.;I+build.+Ship.+Improve)." />
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=C2793E&center=true&vCenter=true&width=650&lines=I+build+software+for+real+businesses.;I+turn+messy+workflows+into+systems.;I+build.+Ship.+Improve." />
-</a>
-
-<br><br>
-
-<table>
-<tr>
-<td width="55%" align="left">
+\<br>\<br>
 
 ### `ALI / FATHAN`
 
-**Full-Stack Developer**
-**Backend-Focused Builder**
+**Full-Stack Developer · Backend-Focused Builder**
 
 I build software that solves real business problems.
 
-Not just demos.
-Not just tutorials.
+Not just demos. Not just tutorials.
 
 **Real requirements → real systems → real users.**
 
-<br>
-
 `⌖ Casablanca, Morocco`
 
-</td>
-
-<td width="45%" align="left">
+\<br>
 
 ```text
 ╭──────────────────────────────╮
@@ -45,43 +31,24 @@ Not just tutorials.
 │  CONFONDA ERP      SHIPPED   │
 │  MOROCCAN PAYROLL  BUILDING  │
 │                              │
-│  MODE                       │
-│  PRODUCT BUILDER             │
-│                              │
-│  NEXT                       │
-│  PRODUCTIZATION              │
+│  MODE: PRODUCT BUILDER       │
+│  NEXT: PRODUCTIZATION        │
 ╰──────────────────────────────╯
 ```
 
-</td>
-</tr>
-</table>
+\<br>
 
-<br>
+\<a href="[https://github.com/alifathan07](https://github.com/alifathan07)"> \<img src="[https://img.shields.io/badge/EXPLORE_MY_WORK-0B1017?style=for-the-badge&logo=github&logoColor=E8EDF2](https://img.shields.io/badge/EXPLORE_MY_WORK-0B1017?style=for-the-badge\&logo=github\&logoColor=E8EDF2)" /> \</a> \<a href="mailto\:alifathan0210\@gmail.com"> \<img src="[https://img.shields.io/badge/GET_IN_TOUCH-C2793E?style=for-the-badge&logo=gmail&logoColor=0B1017](https://img.shields.io/badge/GET_IN_TOUCH-C2793E?style=for-the-badge\&logo=gmail\&logoColor=0B1017)" /> \</a>
 
-<a href="https://github.com/alifathan07">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-0B1017?style=for-the-badge&logo=github&logoColor=E8EDF2&labelColor=0B1017" />
-</a>
-&nbsp;
-<a href="mailto:alifathan0210@gmail.com">
-<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-C2793E?style=for-the-badge&logo=gmail&logoColor=0B1017&labelColor=C2793E" />
-</a>
+\<br>\<br>
 
-<br><br>
+`FULL-STACK` · `BACKEND` · `SYSTEMS` · `BUSINESS SOFTWARE` · `PRODUCTS`
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C2793E&section=header&width=100%" />
-
-<br>
-
-`FULL-STACK`   `BACKEND`   `SYSTEMS`   `BUSINESS SOFTWARE`   `PRODUCTS`
-
-<br><br>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## `01 / WHAT I'VE SHIPPED`
 
@@ -89,32 +56,26 @@ Not just tutorials.
 
 **A real ERP. Built for a real construction company.**
 
-</div>
-
-<table>
-<tr>
-<td width="60%" valign="top">
+\</div>
 
 I built Confonda ERP to replace fragmented manual workflows with one connected system.
 
-It is used for actual day-to-day operations — this wasn't built as a portfolio piece.
+It is used for actual day-to-day operations. This wasn't built as a portfolio piece.
 
-The system handles:
+**The system handles:**
 
-* Purchasing & suppliers
-* Treasury & payments
-* Sales & invoicing
-* Construction sites
-* Cash management
-* Users & permissions
-* Dashboards & reports
-* PDF & Excel generation
-* Email & WhatsApp notifications
-* Mobile / API integration
+- Purchasing & suppliers
+- Treasury & payments
+- Sales & invoicing
+- Construction sites
+- Cash management
+- Users & permissions
+- Dashboards & reports
+- PDF & Excel generation
+- Email & WhatsApp notifications
+- Mobile / API integration
 
-</td>
-
-<td width="40%" valign="top">
+**System workflow:**
 
 ```text
 CONFONDA / ERP
@@ -131,34 +92,23 @@ CASH FLOW
      ↓
 REPORTING
 
-STATUS
-● SHIPPED
-● IN USE
+STATUS: SHIPPED
+STATUS: IN USE
 ```
 
-<br>
+**Technology:**
 
-`Node.js`
-`Express`
-`Prisma`
-`MySQL`
-`EJS`
+`Node.js` `Express` `Prisma` `MySQL` `EJS`
 
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
+\<div align="center">
 
 `REAL BUSINESS` ─── `REAL USERS` ─── `REAL REQUIREMENTS`
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## `02 / CURRENT BUILD`
 
@@ -166,11 +116,7 @@ STATUS
 
 **Payroll software built around real Moroccan workflows.**
 
-<br>
-
-<table>
-<tr>
-<td>
+\</div>
 
 ```text
 COMPANY
@@ -193,61 +139,43 @@ PAYROLL ENGINE
 BULLETIN
 ```
 
-</td>
-
-<td align="left">
-
 ### CURRENT FOCUS
 
-`01` Payroll calculations
-`02` Database design
-`03` Authentication
-`04` Business rules
-`05` Payslips
-
-<br>
+- `01` Payroll calculations
+- `02` Database design
+- `03` Authentication
+- `04` Business rules
+- `05` Payslips
 
 **Built around actual Moroccan payroll rules, not generic demo calculations.**
 
-</td>
-</tr>
-</table>
+\<div align="center">
 
-<br>
+\<img width="100%" src="[https://progress-bar.dev/70/?title=BUILDING&width=400&color=C2793E](https://progress-bar.dev/70/?title=BUILDING\&width=400\&color=C2793E)" />
 
-<img src="https://progress-bar.dev/70/?title=BUILDING&width=500&color=C2793E" />
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## `03 / THE STACK`
 
-<br>
+\<br>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,js,mysql,prisma,html,css,jquery,git,github,vscode,postman&perline=6" />
+\<img width="100%" src="[https://skillicons.dev/icons?i=nodejs,express,js,mysql,prisma,html,css,jquery,git,github,vscode,postman&perline=4](https://skillicons.dev/icons?i=nodejs,express,js,mysql,prisma,html,css,jquery,git,github,vscode,postman\&perline=4)" />
 
-<br><br>
-
-```text
-BACKEND        DATABASE        FRONTEND        TOOLS
-Node.js        MySQL           HTML            Git
-Express        Prisma          CSS             GitHub
-JavaScript                     jQuery          VS Code
-                                               Postman
-```
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## `04 / HOW I BUILD`
 
-<br>
+\<br>
+
+\</div>
 
 ```text
        PROBLEM
@@ -279,59 +207,39 @@ JavaScript                     jQuery          VS Code
           └───────────────↻
 ```
 
-<br>
+\<div align="center">
 
 I care less about collecting technologies and more about understanding the path from
 
 **problem → product.**
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## `05 / PHILOSOPHY`
 
-<br>
+\<br>
 
-<table>
-<tr>
-<td align="center">
-
-### `LEARN`
+### LEARN
 
 Understand the system.
 
-</td>
-
-<td align="center">
-
-### `BUILD`
+### BUILD
 
 Solve the real problem.
 
-</td>
-
-<td align="center">
-
-### `SHIP`
+### SHIP
 
 Put it in production.
 
-</td>
-
-<td align="center">
-
-### `IMPROVE`
+### IMPROVE
 
 Listen. Iterate. Repeat.
 
-</td>
-</tr>
-</table>
-
-<br>
+\<br>
 
 ```js
 const philosophy = {
@@ -343,15 +251,15 @@ const philosophy = {
 };
 ```
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## `06 / DIRECTION`
 
-<br>
+\<br>
 
 ```text
 FREELANCE
@@ -365,7 +273,7 @@ PRODUCTS
 SAAS
 ```
 
-<br>
+\<br>
 
 ### The goal isn't to know thirty frameworks.
 
@@ -377,71 +285,60 @@ SAAS
 
 ### and get paid for it.
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## `07 / NOW`
 
-<br>
-
-<table>
-<tr>
-<td>
+\<br>
 
 **BUILDING**
 
 Moroccan Payroll
 
-</td>
-<td>
+\<br>
 
 **SHIPPED**
 
 Confonda ERP
 
-</td>
-<td>
+\<br>
 
 **LEARNING**
 
 Architecture & systems design
 
-</td>
-<td>
+\<br>
 
 **IMPROVING**
 
 Engineering fundamentals
 
-</td>
-<td>
+\<br>
 
 **NEXT**
 
 Productization
 
-</td>
-</tr>
-</table>
+\<br>\<br>
 
-<br><br>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1B2735,50:101722,100:080C12](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:1B2735,50:101722,100:080C12)" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1B2735,50:101722,100:080C12" />
-
-<h2>BUILD. SHIP. IMPROVE.</h2>
+## BUILD. SHIP. IMPROVE.
 
 `one real system at a time.`
 
-<br><br>
+\<br>
 
-<a href="mailto:alifathan0210@gmail.com">GET IN TOUCH</a>
-  •   <a href="https://github.com/alifathan07">GITHUB</a>
+\<a href="mailto\:alifathan0210\@gmail.com">GET IN TOUCH\</a>
+  •  
+\<a href="[https://github.com/alifathan07](https://github.com/alifathan07)">GITHUB\</a>
 
-<br><br>
+\<br>\<br>
 
-<sub>© ALI FATHAN</sub>
+\<sub>© ALI FATHAN\</sub>
 
-</div>
+\</div>
