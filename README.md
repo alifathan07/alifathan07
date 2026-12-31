@@ -1,12 +1,13 @@
-&#x20;\<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=ALI%20FATHAN&fontSize=48&fontColor=E8EDF2&animation=fadeIn&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%2F%2F%20BUILDER%20%2F%2F%20SHIPPER&descSize=12&descColor=C2793E&descAlignY=64&color=0:080C12,50:101722,100:1B2735](https://capsule-render.vercel.app/api?type=waving\&height=180\&section=header\&text=ALI%20FATHAN\&fontSize=48\&fontColor=E8EDF2\&animation=fadeIn\&fontAlignY=42\&desc=SOFTWARE%20ENGINEER%20%2F%2F%20BUILDER%20%2F%2F%20SHIPPER\&descSize=12\&descColor=C2793E\&descAlignY=64\&color=0:080C12,50:101722,100:1B2735)" />
+<div align="center">
 
-\<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=ALI%20FATHAN&fontSize=48&fontColor=E8EDF2&animation=fadeIn&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%2F%2F%20BUILDER%20%2F%2F%20SHIPPER&descSize=12&descColor=C2793E&descAlignY=64&color=0:080C12,50:101722,100:1B2735" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=C2793E&center=true&vCenter=true&width=600&lines=I+build+software+for+real+businesses.;I+turn+messy+workflows+into+systems.;I+build.+Ship.+Improve](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=900\&color=C2793E\&center=true\&vCenter=true\&width=600\&lines=I+build+software+for+real+businesses.;I+turn+messy+workflows+into+systems.;I+build.+Ship.+Improve)." />
+<br>
 
-\<br>\<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=C2793E&center=true&vCenter=true&width=600&lines=I+build+software+for+real+businesses.;I+turn+messy+workflows+into+systems.;I+build.+Ship.+Improve." width="100%" />
+
+<br><br>
 
 ### `ALI / FATHAN`
 
@@ -20,7 +21,7 @@ Not just demos. Not just tutorials.
 
 `⌖ Casablanca, Morocco`
 
-\<br>
+<br>
 
 ```text
 ╭──────────────────────────────╮
@@ -36,19 +37,24 @@ Not just demos. Not just tutorials.
 ╰──────────────────────────────╯
 ```
 
-\<br>
+<br>
 
-\<a href="[https://github.com/alifathan07](https://github.com/alifathan07)"> \<img src="[https://img.shields.io/badge/EXPLORE_MY_WORK-0B1017?style=for-the-badge&logo=github&logoColor=E8EDF2](https://img.shields.io/badge/EXPLORE_MY_WORK-0B1017?style=for-the-badge\&logo=github\&logoColor=E8EDF2)" /> \</a> \<a href="mailto\:alifathan0210\@gmail.com"> \<img src="[https://img.shields.io/badge/GET_IN_TOUCH-C2793E?style=for-the-badge&logo=gmail&logoColor=0B1017](https://img.shields.io/badge/GET_IN_TOUCH-C2793E?style=for-the-badge\&logo=gmail\&logoColor=0B1017)" /> \</a>
+<a href="https://github.com/alifathan07">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-0B1017?style=for-the-badge&logo=github&logoColor=E8EDF2" alt="Explore my work" />
+</a>
+<a href="mailto:alifathan0210@gmail.com">
+  <img src="https://img.shields.io/badge/GET_IN_TOUCH-C2793E?style=for-the-badge&logo=gmail&logoColor=0B1017" alt="Get in touch" />
+</a>
 
-\<br>\<br>
+<br><br>
 
 `FULL-STACK` · `BACKEND` · `SYSTEMS` · `BUSINESS SOFTWARE` · `PRODUCTS`
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## `01 / WHAT I'VE SHIPPED`
 
@@ -56,7 +62,7 @@ Not just demos. Not just tutorials.
 
 **A real ERP. Built for a real construction company.**
 
-\</div>
+</div>
 
 I built Confonda ERP to replace fragmented manual workflows with one connected system.
 
@@ -100,15 +106,15 @@ STATUS: IN USE
 
 `Node.js` `Express` `Prisma` `MySQL` `EJS`
 
-\<div align="center">
+<div align="center">
 
-`REAL BUSINESS` ─── `REAL USERS` ─── `REAL REQUIREMENTS`
+`REAL BUSINESS` · `REAL USERS` · `REAL REQUIREMENTS`
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## `02 / CURRENT BUILD`
 
@@ -116,7 +122,7 @@ STATUS: IN USE
 
 **Payroll software built around real Moroccan workflows.**
 
-\</div>
+</div>
 
 ```text
 COMPANY
@@ -149,33 +155,31 @@ BULLETIN
 
 **Built around actual Moroccan payroll rules, not generic demo calculations.**
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://progress-bar.dev/70/?title=BUILDING&width=400&color=C2793E](https://progress-bar.dev/70/?title=BUILDING\&width=400\&color=C2793E)" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING-C2793E?style=for-the-badge" alt="Building" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## `03 / THE STACK`
 
-\<br>
+<br>
 
-\<img width="100%" src="[https://skillicons.dev/icons?i=nodejs,express,js,mysql,prisma,html,css,jquery,git,github,vscode,postman&perline=4](https://skillicons.dev/icons?i=nodejs,express,js,mysql,prisma,html,css,jquery,git,github,vscode,postman\&perline=4)" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,js,mysql,prisma,html,css,jquery,git,github,vscode,postman&perline=4" width="100%" alt="Technology stack" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## `04 / HOW I BUILD`
 
-\<br>
-
-\</div>
+</div>
 
 ```text
        PROBLEM
@@ -207,21 +211,21 @@ BULLETIN
           └───────────────↻
 ```
 
-\<div align="center">
+<div align="center">
 
 I care less about collecting technologies and more about understanding the path from
 
 **problem → product.**
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## `05 / PHILOSOPHY`
 
-\<br>
+<br>
 
 ### LEARN
 
@@ -239,7 +243,9 @@ Put it in production.
 
 Listen. Iterate. Repeat.
 
-\<br>
+<br>
+
+</div>
 
 ```js
 const philosophy = {
@@ -251,15 +257,13 @@ const philosophy = {
 };
 ```
 
-\</div>
-
 ---
 
-\<div align="center">
+<div align="center">
 
 ## `06 / DIRECTION`
 
-\<br>
+<br>
 
 ```text
 FREELANCE
@@ -273,7 +277,7 @@ PRODUCTS
 SAAS
 ```
 
-\<br>
+<br>
 
 ### The goal isn't to know thirty frameworks.
 
@@ -285,60 +289,60 @@ SAAS
 
 ### and get paid for it.
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## `07 / NOW`
 
-\<br>
+<br>
 
 **BUILDING**
 
 Moroccan Payroll
 
-\<br>
+<br>
 
 **SHIPPED**
 
 Confonda ERP
 
-\<br>
+<br>
 
 **LEARNING**
 
 Architecture & systems design
 
-\<br>
+<br>
 
 **IMPROVING**
 
 Engineering fundamentals
 
-\<br>
+<br>
 
 **NEXT**
 
 Productization
 
-\<br>\<br>
+<br><br>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1B2735,50:101722,100:080C12](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:1B2735,50:101722,100:080C12)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1B2735,50:101722,100:080C12" />
 
 ## BUILD. SHIP. IMPROVE.
 
 `one real system at a time.`
 
-\<br>
+<br>
 
-\<a href="mailto\:alifathan0210\@gmail.com">GET IN TOUCH\</a>
-  •  
-\<a href="[https://github.com/alifathan07](https://github.com/alifathan07)">GITHUB\</a>
+<a href="mailto:alifathan0210@gmail.com">GET IN TOUCH</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/alifathan07">GITHUB</a>
 
-\<br>\<br>
+<br><br>
 
-\<sub>© ALI FATHAN\</sub>
+<sub>© ALI FATHAN</sub>
 
-\</div>
+</div>
